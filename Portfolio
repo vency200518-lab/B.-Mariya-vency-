@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>B. Mariya Vency - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header Section -->
+  <header>
+    <img src="https://i.postimg.cc/pL0ZYpCB/Screenshot-20250919-194103-Whats-App.jpg" alt="Profile Picture" class="profile-pic">
+    <h1>B. Mariya Vency</h1>
+    <p>📞 0987654318 | ✉️ vency@gmail.com</p>
+    <p>Web Developer | HTML | CSS | Python</p>
+  </header>
+
+  <!-- Objective -->
+  <section>
+    <h2>🎯 Objective</h2>
+    <p>Experienced in Web Development, skilled in HTML, CSS, and Python. Passionate about creating user-friendly designs and learning new technologies.</p>
+  </section>
+
+  <!-- Qualifications -->
+  <section>
+    <h2>📘 Qualifications</h2>
+    <ul>
+      <li>+2 in Sacred Heart Matric Secondary School</li>
+    </ul>
+  </section>
+
+  <!-- Skills -->
+  <section>
+    <h2>🛠 Skills</h2>
+    <div class="skills">
+      <span>Python</span>
+      <span>Java</span>
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>Photoshop</span>
+      <span>Video Editing</span>
+      <span>Drawing</span>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section>
+    <h2>🏆 Certifications & Achievements</h2>
+    <ul>
+      <li>Naan Mudhalvan</li>
+      <li>Web Designing</li>
+      <li>Sports Activities</li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 B. Mariya Vency | Portfolio Website</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
